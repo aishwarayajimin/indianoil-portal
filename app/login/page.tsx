@@ -112,7 +112,7 @@ export default function LoginPage() {
                 key={acc.role}
                 onClick={() => handleRoleSelect(acc.role as "customer" | "sales")}
                 style={{
-                  flex: 1, padding: "10px 8px", borderRadius: 8, border: "none", cursor: "pointer",
+                  flex: 1, padding: "10px 8px", borderRadius: 8, outline: "none", cursor: "pointer",
                   background: selectedRole === acc.role ? "linear-gradient(135deg, rgba(255,107,53,0.2), rgba(255,184,0,0.1))" : "transparent",
                   border: selectedRole === acc.role ? "1px solid rgba(255,107,53,0.4)" : "1px solid transparent",
                   color: selectedRole === acc.role ? "var(--orange)" : "var(--muted)",

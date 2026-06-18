@@ -74,7 +74,7 @@ export default function DemandPage() {
         ].map(v => (
           <button key={v.key} onClick={() => setActiveView(v.key as any)}
             style={{
-              display: "flex", alignItems: "center", gap: 6, padding: "8px 16px", borderRadius: 8, border: "none", cursor: "pointer",
+              display: "flex", alignItems: "center", gap: 6, padding: "8px 16px", borderRadius: 8, outline: "none", cursor: "pointer",
               background: activeView === v.key ? "linear-gradient(135deg, rgba(255,107,53,0.2), rgba(255,184,0,0.1))" : "transparent",
               border: activeView === v.key ? "1px solid rgba(255,107,53,0.3)" : "1px solid transparent",
               color: activeView === v.key ? "var(--orange)" : "var(--muted)",
